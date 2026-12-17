@@ -167,3 +167,144 @@ a {
 canvas {
   touch-action: none;
 }
+header select {
+  width: 100%;
+  margin: 6px 0;
+}
+.score {
+  font-size: 18px;
+  font-variant-numeric: tabular-nums;
+  color: #affaac;
+}
+.guide,
+.finish section {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 94px;
+  background: #172635ed;
+  color: white;
+  border-radius: 14px;
+  padding: 11px 16px;
+  text-align: center;
+  width: max-content;
+  max-width: 85vw;
+}
+.finish {
+  position: fixed;
+  inset: 0;
+  background: #10203077;
+}
+.finish section {
+  bottom: 50%;
+  transform: translate(-50%, 50%);
+  padding: 32px;
+}
+.finish button {
+  background: #affaac;
+  color: #193329;
+}
+.guide {
+  pointer-events: none;
+}
+header select {
+  max-width: 230px;
+}
+.materials {
+  color: #ffd58b;
+  margin-top: 6px;
+}
+.cost {
+  display: block;
+  color: inherit;
+  font-size: 11px;
+  margin-top: 3px;
+}
+.guide {
+  bottom: 110px;
+}
+canvas.planning {
+  cursor: crosshair;
+}
+.blueprint {
+  position: fixed;
+  bottom: 107px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: #172635f5;
+  display: grid;
+  gap: 6px;
+  text-align: center;
+  width: max-content;
+  max-width: 90vw;
+  box-sizing: border-box;
+}
+.blueprint strong {
+  font-size: 16px;
+  letter-spacing: 0;
+}
+.keys {
+  font-size: 11px;
+  color: #deedf4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+.keys i {
+  display: inline-block;
+  background: #61dca9;
+  width: 13px;
+  height: 12px;
+  border-radius: 2px;
+  margin-left: 7px;
+}
+.keys i:nth-child(2) {
+  background: repeating-linear-gradient(135deg, #7b635d 0 3px, #ffdfba 3px 5px);
+}
+.keys i:last-child {
+  background: #3486e5;
+}
+.blueprint button {
+  padding: 7px 24px;
+}
+.build {
+  background: #affaac;
+  color: #17352d;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+@media (max-width: 500px) {
+  footer {
+    gap: 0;
+    padding: 4px;
+  }
+  footer button {
+    padding: 8px 4px;
+    font-size: 11px;
+  }
+  footer b {
+    display: none;
+  }
+  .blueprint {
+    bottom: 85px;
+    padding: 9px;
+  }
+}
+@media (max-height: 600px) {
+  .blueprint {
+    left: auto;
+    right: 8px;
+    top: 8px;
+    bottom: auto;
+    transform: none;
+    max-width: 46vw;
+  }
+  header {
+    max-width: 40vw;
+  }
+}

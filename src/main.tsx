@@ -1,3 +1,4 @@
+import { ArcadeUI } from "./ArcadeUI";
 import { Stars } from "./stars";
 import { City } from "./city/game";
 import { biomes, type Biome } from "./city/biomes";
@@ -27,6 +28,7 @@ function App() {
       <canvas ref={canvas} />
       <header>
         <strong>Blockwork</strong>
+        <a href="?demo=arcade">Play Arcade ↗</a>
         <a href="?demo=stars">Play Star Run ↗</a>
         <small>{stats}</small>
         <details open>
@@ -144,7 +146,9 @@ function StarRun() {
 createRoot(document.getElementById("root")!).render(
   new URLSearchParams(location.search).get("demo") === "stars" ? (
     <StarRun />
-  ) : (
+  ) : new URLSearchParams(location.search).get("demo") === "city" ? (
     <App />
+  ) : (
+    <ArcadeUI />
   ),
 );
