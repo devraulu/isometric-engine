@@ -1,0 +1,169 @@
+body {
+  margin: 0;
+  background: #90cada;
+  color: white;
+  font: 600 14px system-ui;
+}
+canvas {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: grab;
+}
+canvas:active {
+  cursor: grabbing;
+}
+header,
+footer,
+aside {
+  position: fixed;
+  display: flex;
+  align-items: center;
+  background: #172635f5;
+  box-shadow: 0 6px 20px #1234;
+  border-radius: 16px;
+  padding: 15px 20px;
+  gap: 16px;
+}
+header {
+  top: 20px;
+  left: 20px;
+  align-items: start;
+  flex-direction: column;
+  gap: 4px;
+}
+strong {
+  font-size: 22px;
+  letter-spacing: -1px;
+}
+small {
+  color: #bdd1da;
+  white-space: pre;
+  font-variant-numeric: tabular-nums;
+}
+aside {
+  right: 20px;
+  top: 20px;
+  font-size: 12px;
+}
+span:before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  margin-right: 6px;
+  background: #ff9984;
+}
+span:nth-child(2):before {
+  background: #83cfdf;
+}
+span:last-child:before {
+  background: #ffcb68;
+}
+footer {
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  gap: 3px;
+  padding: 7px;
+  white-space: nowrap;
+}
+button {
+  background: none;
+  border: 0;
+  border-radius: 10px;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  padding: 12px;
+}
+button:hover {
+  background: #405064;
+}
+button[aria-pressed="true"] {
+  background: #affaac;
+  color: #16352b;
+}
+b {
+  height: 24px;
+  border-left: 1px solid #ffffff40;
+  margin: 0 5px;
+}
+@media (max-width: 700px) {
+  aside {
+    top: 110px;
+    left: 20px;
+    right: auto;
+    gap: 9px;
+    padding: 10px;
+  }
+  button {
+    padding: 10px 6px;
+    font-size: 12px;
+  }
+}
+header {
+  max-height: calc(100dvh - 140px);
+  overflow: auto;
+}
+details {
+  width: 100%;
+  margin-top: 8px;
+  border-top: 1px solid #ffffff28;
+  min-width: 226px;
+}
+summary {
+  padding-top: 12px;
+  cursor: pointer;
+  color: #affaac;
+}
+section {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+label,
+section div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+select,
+section button {
+  background: #334658;
+  color: white;
+  padding: 7px;
+  border: 0;
+  border-radius: 7px;
+  font: inherit;
+}
+select {
+  width: 112px;
+}
+input {
+  width: 100%;
+  accent-color: #affaac;
+}
+output {
+  color: #affaac;
+}
+@media (max-width: 700px) {
+  aside {
+    display: none;
+  }
+  header {
+    left: 10px;
+    top: 10px;
+    padding: 12px;
+  }
+}
+a {
+  color: #a7ebdc;
+  font-size: 13px;
+}
+canvas {
+  touch-action: none;
+}
